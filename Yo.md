@@ -1,0 +1,1 @@
+I'm a solo dev working with Claude on this project, if you notice any architectural flaws or bugs please report them or even make a PR to fix them and ill review them and maybe add them in, I am super passionate about this project and I am hoping it increases online anonymity and reduces government tracking and age checks which have been becoming an increasingly big problem. 
